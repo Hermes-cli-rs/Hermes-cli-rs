@@ -1,11 +1,35 @@
 # Hermes in Rust
 
+<img src="docs/hero.svg" width="1200" alt="Hermes in Rust — open-source, Rust-only agent stack around the Hermes gateway">
+
 An open-source, Rust-only agent stack around the Hermes gateway — every part its own repo, its own release and installer.
+
+## What this is · Try it first
+
+- **The product — try it:** [**Hermes-Agent-Rs**](https://github.com/hunterlaidlawwork/Hermes-Agent-Rs) is the app. One
+  egui/eframe codebase for desktop (Linux · macOS · Windows) and Android, talking to the Hermes gateway over the same
+  WebSocket JSON-RPC and REST API as the official apps — chats, agents, market, library, routines, inbox, terminal,
+  voice. Prebuilt binaries are attached to each [release](https://github.com/hunterlaidlawwork/Hermes-Agent-Rs/releases)
+  (including Android APKs).
+- **Install the stack:** [**hermes-stack**](https://github.com/hunterlaidlawwork/hermes-stack) is the front door. One
+  clone, every part as a git submodule in a visible folder, pinned in `stack.json`, with a single installer.
+
+```sh
+git clone --recurse-submodules https://github.com/hunterlaidlawwork/hermes-stack.git
+cd hermes-stack
+./install.sh            # submodules, stack-sync, powerkit install
+./install.sh --list     # per-part install commands in manifest order
+```
+
+<img src="docs/stack.svg" width="1200" alt="How the Hermes Rust stack fits together: clients talk to the Hermes gateway; every part is its own Rust repo, pinned by hermes-stack">
+
+## Parts
 
 - **Client** — [Hermes-Agent-Rs](https://github.com/hunterlaidlawwork/Hermes-Agent-Rs): one egui desktop + Android app for the gateway (chats, agents, skills, terminal, stack tools).
 - **Toolkit** — [hermes-powerkit](https://github.com/hunterlaidlawwork/hermes-powerkit): profiles, skills, local models, token switch, hub + egui app.
 - **Umbrella** — [hermes-stack](https://github.com/hunterlaidlawwork/hermes-stack): submodules, `stack.json` manifest, `stack-sync`, `HOW-IT-WORKS`.
 - **Terminal** — [hermes-tui-rs](https://github.com/hunterlaidlawwork/hermes-tui-rs): ratatui front-end, streaming chat, tool cards, session resume.
+- **Agent CLI** — [agent-cli-rs](https://github.com/hunterlaidlawwork/agent-cli-rs): clean-room agentic coding CLI (REPL, headless, ACP server). It calls the Anthropic Messages API directly — **metered per token** unless you point it at an existing subscription/OAuth login; see its README.
 - **Local models** — [littlebit-hermes-rs](https://github.com/hunterlaidlawwork/littlebit-hermes-rs): tiny models distilled from your own skills, served locally.
 - **Multi-agent** — [lobby-multiplayer-rs](https://github.com/hunterlaidlawwork/lobby-multiplayer-rs) + [lobby-hub-rs](https://github.com/hunterlaidlawwork/lobby-hub-rs): parallel bots on one board, group asks from phone or desktop.
 - **Free models** — [free-council-rs](https://github.com/hunterlaidlawwork/free-council-rs): councils across free LLM seats.
@@ -13,20 +37,18 @@ An open-source, Rust-only agent stack around the Hermes gateway — every part i
 
 ## Start here
 
-1. [hermes-stack](https://github.com/hunterlaidlawwork/hermes-stack) — what the parts are and how they fit.
-2. [hermes-powerkit](https://github.com/hunterlaidlawwork/hermes-powerkit) — the installable toolkit.
-3. [Hermes-Agent-Rs](https://github.com/hunterlaidlawwork/Hermes-Agent-Rs) — the desktop + Android client.
-
-```sh
-git clone https://github.com/hunterlaidlawwork/hermes-stack
-cd hermes-stack
-./install.sh            # submodules, stack-sync, powerkit install
-./install.sh --list     # per-part install commands in manifest order
-```
+1. [Hermes-Agent-Rs](https://github.com/hunterlaidlawwork/Hermes-Agent-Rs) — try the desktop + Android client (grab a release binary).
+2. [hermes-stack](https://github.com/hunterlaidlawwork/hermes-stack) — what the parts are and how they fit; run `./install.sh`.
+3. [hermes-powerkit](https://github.com/hunterlaidlawwork/hermes-powerkit) — `hermes-powerkit setup` then `hermes-powerkit doctor`.
 
 ## Other parts
 
-[platform-dev-rs](https://github.com/hunterlaidlawwork/platform-dev-rs) · [researcher-loop-rs](https://github.com/hunterlaidlawwork/researcher-loop-rs) · [powerkit-android](https://github.com/hunterlaidlawwork/powerkit-android) · [imgrid-rs](https://github.com/hunterlaidlawwork/imgrid-rs) · [bot-avatars-rs](https://github.com/hunterlaidlawwork/bot-avatars-rs) · [claude-ref-rs](https://github.com/hunterlaidlawwork/claude-ref-rs) · [claude-code-rs](https://github.com/hunterlaidlawwork/claude-code-rs) · [craft-bridge-rs](https://github.com/hunterlaidlawwork/craft-bridge-rs)
+[platform-dev-rs](https://github.com/hunterlaidlawwork/platform-dev-rs) · [researcher-loop-rs](https://github.com/hunterlaidlawwork/researcher-loop-rs) · [powerkit-android](https://github.com/hunterlaidlawwork/powerkit-android) · [imgrid-rs](https://github.com/hunterlaidlawwork/imgrid-rs) · [bot-avatars-rs](https://github.com/hunterlaidlawwork/bot-avatars-rs) · [config-ref-rs](https://github.com/hunterlaidlawwork/config-ref-rs) · [agent-cli-rs](https://github.com/hunterlaidlawwork/agent-cli-rs) · [artbridge-rs](https://github.com/hunterlaidlawwork/artbridge-rs)
+
+## Commercial / support
+
+Everything here is free to use under its licence — no paid tier, no pricing page. For commercial questions or
+support, open an issue on the repo concerned, or email the address on my GitHub profile.
 
 ## Licence
 
