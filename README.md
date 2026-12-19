@@ -4,6 +4,8 @@
 
 An open-source, Rust-only agent stack around the Hermes gateway — every part its own repo, its own release and installer.
 
+> **Unofficial and independent.** Not affiliated with, endorsed by, or sponsored by Nous Research, the authors of Hermes Agent.
+
 ## What this is · Try it first
 
 - **The product — try it:** [**Hermes-Agent-Rs**](https://github.com/Hermes-cli-rs/Hermes-Agent-Rs) is the app. One
@@ -33,6 +35,8 @@ cd hermes-stack
 - **Local models** — [littlebit-hermes-rs](https://github.com/Hermes-cli-rs/littlebit-hermes-rs): tiny models distilled from your own skills, served locally.
 - **Multi-agent** — [lobby-multiplayer-rs](https://github.com/Hermes-cli-rs/lobby-multiplayer-rs) + [lobby-hub-rs](https://github.com/Hermes-cli-rs/lobby-hub-rs): parallel bots on one board, group asks from phone or desktop.
 - **Free models** — [free-council-rs](https://github.com/Hermes-cli-rs/free-council-rs): councils across free LLM seats.
+- **Error fixing** — [errfix-rs](https://github.com/Hermes-cli-rs/errfix-rs): reports errors for a Hermes machine (logs, journald, plugins, config, doctor), dedupes by signature, applies fast-path known fixes, and sends the rest to a repair agent.
+- **Spend** — [token-spend-rs](https://github.com/Hermes-cli-rs/token-spend-rs): token cost and spending analysis — multi-source scan, savings, burn projection, budget alerts, egui dashboard.
 - **Security-minded tools** — [host-exec-rs](https://github.com/Hermes-cli-rs/host-exec-rs) (token-gated loopback bridge for host commands: argv allowlist, path jail, receipts), [license-guard-rs](https://github.com/Hermes-cli-rs/license-guard-rs) (permissive-only licence policy), [audit-agent-rs](https://github.com/Hermes-cli-rs/audit-agent-rs) (build gates, secrets, docs, stack contracts).
 
 ## Start here
@@ -52,4 +56,4 @@ support, open an issue on the repo concerned, or email the address on my GitHub 
 
 ## Licence
 
-Permissive: MIT (Hermes stack parts) — MIT OR Apache-2.0 for the newer parts. Use them for your whole stack.
+Permissive: MIT OR Apache-2.0 for every code part — see `LICENSE-MIT` and `LICENSE-APACHE` in each repo. Use them for your whole stack.
