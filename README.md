@@ -6,6 +6,10 @@
 
 An open-source, Rust-only agent stack around the Hermes gateway — every part its own repo, its own release and installer.
 
+[![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue?style=flat-square)](https://github.com/Hermes-cli-rs/hermes-stack/blob/main/LICENSE)
+[![product release](https://img.shields.io/github/v/release/Hermes-cli-rs/Hermes-Agent-Rs?style=flat-square&label=Hermes-Agent-Rs)](https://github.com/Hermes-cli-rs/Hermes-Agent-Rs/releases)
+[![stack release](https://img.shields.io/github/v/release/Hermes-cli-rs/hermes-stack?style=flat-square&label=hermes-stack)](https://github.com/Hermes-cli-rs/hermes-stack/releases)
+
 > **Unofficial and independent.** Not affiliated with, endorsed by, or sponsored by Nous Research, the authors of Hermes Agent.
 
 ## What this is · Try it first
