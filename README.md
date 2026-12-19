@@ -55,6 +55,25 @@ cd hermes-stack
 
 [platform-dev-rs](https://github.com/Hermes-cli-rs/platform-dev-rs) · [researcher-loop-rs](https://github.com/Hermes-cli-rs/researcher-loop-rs) · [powerkit-android](https://github.com/Hermes-cli-rs/powerkit-android) · [imgrid-rs](https://github.com/Hermes-cli-rs/imgrid-rs) · [bot-avatars-rs](https://github.com/Hermes-cli-rs/bot-avatars-rs) · [config-ref-rs](https://github.com/Hermes-cli-rs/config-ref-rs) · [agent-cli-rs](https://github.com/Hermes-cli-rs/agent-cli-rs) · [artbridge-rs](https://github.com/Hermes-cli-rs/artbridge-rs)
 
+## Built by community, for community
+
+Every part is open source and open to contributions from anyone — you do not need write access:
+**fork → branch → pull request**. CI gates (fmt, clippy, tests, doc) must be green, a maintainer
+merges, and a release is tagged and built automatically.
+
+- **Contribute:** read `CONTRIBUTING.md` in the repo — branch naming, Conventional Commits, DCO
+  (`git commit -s`, no CLA form), the fmt/clippy/test/doc gates, licence MIT OR Apache-2.0.
+- **Templates and labels:** issue forms for bug reports, feature requests and **build requests**;
+  a PR template; `CODE_OF_CONDUCT.md`; `SECURITY.md`; `docs/LABELS.md` (`good first issue`,
+  `help wanted`, `build-request`). Issues and discussions are on for every repo.
+- **Ask for a build:** open a **Build request** issue. The community release loop
+  ([community-build-rs](https://github.com/Hermes-cli-rs/community-build-rs)) scans issues and
+  errfix reports, asks the master brain (the default Hermes profile) for a plan, opens a gated PR,
+  and cuts the next `vX.Y.Z` when it merges.
+- **How it works:** [HOW-IT-WORKS.md §2.15](https://github.com/Hermes-cli-rs/hermes-stack/blob/main/HOW-IT-WORKS.md)
+  has the flow and the diagram; [hermes-stack CONTRIBUTING](https://github.com/Hermes-cli-rs/hermes-stack/blob/main/CONTRIBUTING.md)
+  has the stack view.
+
 ## Commercial / support
 
 Everything here is free to use under its licence — no paid tier, no pricing page. For commercial questions or
