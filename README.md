@@ -1,5 +1,7 @@
 # Hermes in Rust
 
+<img src="docs/icon-256.png" width="88" align="right" alt="Hermes app icon — black-ink girl with thorn crown and red cheek streaks on a dark rounded square">
+
 <img src="docs/hero.svg" width="1200" alt="Hermes in Rust — open-source, Rust-only agent stack around the Hermes gateway">
 
 An open-source, Rust-only agent stack around the Hermes gateway — every part its own repo, its own release and installer.
