@@ -1,4 +1,48 @@
-# Lobotomy Labs in Rust + Rattle
+# Lobotomy Labs — AI built in Rust and Rattle
+
+![Lobotomy Labs icon](docs/icon-256.png){width=88 align=right}
+
+![Lobotomy Labs hero](docs/hero.svg){width=1200}
+
+**Lobotomy Labs** is an open‑source AI stack written entirely in Rust with pure decision logic in Rattle. We ship:
+
+- **Lobotomy Labs Agent** – desktop (Linux·macOS·Windows) and Android client built with `egui`/`eframe`.
+- **Lobotomy Labs TUI** – terminal UI (`ratatui`) for headless use.
+- **Rattle cores** – provably correct decision cores, each with a Rust twin and differential tests.
+- **The OS** – `lobotomy-stack` orchestrates every part as a separate repo, submodule, and release.
+- **Free Council** – free‑LLM seat aggregation and benchmarking.
+- **Benchmarks** – reproducible performance and cost measurements.
+
+### Core repositories
+
+- **agent-rs** – the main desktop/Android app: https://github.com/Lobotomy-Labs/agent-rs
+- **tui-rs** – terminal UI: https://github.com/Lobotomy-Labs/tui-rs
+- **lobotomy-stack** – the meta‑repo with submodules and installer: https://github.com/Lobotomy-Labs/lobotomy-stack
+- **free-council-rs** – free‑model council: https://github.com/Lobotomy-Labs/free-council-rs
+- **benchmarks** – benchmark suite: https://github.com/Lobotomy-Labs/benchmarks
+- *(and many more under the `lobotomy-*` prefix)*
+
+### Build & install
+
+```sh
+# clone the stack (includes all lobotomy-* repos as submodules)
+git clone --recurse-submodules https://github.com/Lobotomy-Labs/lobotomy-stack.git
+cd lobotomy-stack
+# install dependencies, sync submodules, and build all parts
+./install.sh            # submodules, stack‑sync, powerkit install
+./install.sh --list     # shows per‑part install commands in manifest order
+```
+
+Pre‑built binaries for `agent-rs` (desktop & Android) and `tui-rs` are attached to each release.
+
+### License
+
+All code is licensed **MIT OR Apache‑2.0** (dual permissive). See `LICENSE-MIT` and `LICENSE-APACHE` in each repository.
+
+### Credits
+
+Upstream projects and libraries are listed in [CREDITS.md](CREDITS.md). No third‑party trademarks appear in this README.
+
 
 <!-- Updated by automated sweep -->
 
