@@ -1,5 +1,7 @@
 # Lobotomy Labs in Rust + Rattle
 
+<!-- Updated by automated sweep -->
+
 <img src="docs/icon-256.png" width="88" align="right" alt="Lobotomy Labs app icon — black-ink girl with thorn crown and red cheek streaks on a dark rounded square">
 
 <img src="docs/hero.svg" width="1200" alt="Lobotomy Labs in Rust + Rattle — open-source Rust and Rattle agent stack around the Lobotomy gateway">
