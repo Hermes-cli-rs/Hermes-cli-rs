@@ -109,6 +109,7 @@ What we have made since 2026-12-18:
 | 2026-12-20 | [limbs-rs](https://github.com/Lobotomy-Labs/limbs-rs) | Many-limb shape planner for Lobotomy Labs | in progress |
 | 2026-12-21 | [license-guard-rs-lobotomy](https://github.com/Lobotomy-Labs/license-guard-rs-lobotomy) | - | in progress |
 | 2026-12-21 | [lobotomy-license-guard-rs](https://github.com/Lobotomy-Labs/lobotomy-license-guard-rs) | - | in progress |
+| 2026-12-24 | [Lobotomy-Labs](https://github.com/Lobotomy-Labs/Lobotomy-Labs) | Lobotomy Labs — open-source agent stack | in progress |
 <!-- news:end -->
 
 ## What this is · Try it first
