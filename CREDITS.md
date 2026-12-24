@@ -1,6 +1,6 @@
 # Credits
 
-Lobotomy Labs builds clean-room Rust + Rattle implementations. Third-party names are credited here only; they do not appear in repo names, descriptions, README or UI.
+Lobotomy Labs builds clean-room Rust implementations. Third-party names are credited here only; they do not appear in repo names, descriptions, README or UI.
 
 - **Hermes Agent** — by Nous Research (MIT). The original agent and gateway this stack interoperates with.
 - **Claude Code** — by Anthropic. Reference for agent CLI behaviour and config formats.
