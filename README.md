@@ -58,55 +58,14 @@ An open-source agent stack around the Lobotomy gateway — every part its own re
 <!-- news:start -->
 ## Christmas Eve 2026: what you can get now
 
-**31 tools you can download today.** Each download link answered and its tests passed when this was written.
+**1 tool you can download today.** Each download link answered and its tests passed when this was written.
 
 What we have made since 2026-12-18:
 
 | When | What | It is | Download |
 |---|---|---|---|
-| 2026-12-18 | [agent-cli-rs](https://github.com/Lobotomy-Labs/agent-cli-rs) | Lobotomy Labs CLI for agents | [v0.3.0](https://github.com/Lobotomy-Labs/agent-cli-rs/releases/latest) |
-| 2026-12-18 | [agent-rs](https://github.com/Lobotomy-Labs/agent-rs) | Unofficial Rust desktop + Android client for the Lobotomy gateway (egui/eframe): chats, agents… | [v0.1.6](https://github.com/Lobotomy-Labs/agent-rs/releases/latest) |
-| 2026-12-18 | [announce-rs](https://github.com/Lobotomy-Labs/announce-rs) | Lobotomy Labs announce new GitHub releases to X and LinkedIn: watch repos, compose honest short… | [v0.1.0](https://github.com/Lobotomy-Labs/announce-rs/releases/latest) |
-| 2026-12-18 | [artbridge-rs](https://github.com/Lobotomy-Labs/artbridge-rs) | Rust bridge, control client and headless CLI wrapper for 19 installed design apps: per-app auth… | in progress |
-| 2026-12-18 | [audit-agent-rs](https://github.com/Lobotomy-Labs/audit-agent-rs) | Rust audit CLI: parallel score card for build, docs, licence, secrets, git/CI hygiene and stack… | [v0.1.0](https://github.com/Lobotomy-Labs/audit-agent-rs/releases/latest) |
-| 2026-12-18 | [ballast-rs](https://github.com/Lobotomy-Labs/ballast-rs) | Rust investor toolkit: measured strategy library, portfolio sizing and drift, bootstrap contribution… | [v0.1.0](https://github.com/Lobotomy-Labs/ballast-rs/releases/latest) |
-| 2026-12-18 | [bot-avatars-rs](https://github.com/Lobotomy-Labs/bot-avatars-rs) | Realistic bot avatar generator and app icon set builder for Lobotomy Labs | [v0.4.0](https://github.com/Lobotomy-Labs/bot-avatars-rs/releases/latest) |
-| 2026-12-18 | [ciphersphere-rs](https://github.com/Lobotomy-Labs/ciphersphere-rs) | Encrypted messaging core rebuilt in Rust for Lobotomy Labs | [v0.1.0](https://github.com/Lobotomy-Labs/ciphersphere-rs/releases/latest) |
-| 2026-12-18 | [config-ref-rs](https://github.com/Lobotomy-Labs/config-ref-rs) | Rust CLI: inspect agent CLI (Claude Code) config and import/export commands, agents, skills and… | [v0.1.0](https://github.com/Lobotomy-Labs/config-ref-rs/releases/latest) |
-| 2026-12-18 | [demiurge-rs](https://github.com/Lobotomy-Labs/demiurge-rs) | Demiurge studio core for Lobotomy Labs (Rust): requests -> kinds -> measured gate -> pricing ->… | [v0.2.0](https://github.com/Lobotomy-Labs/demiurge-rs/releases/latest) |
-| 2026-12-18 | [errfix-rs](https://github.com/Lobotomy-Labs/errfix-rs) | Report errors for Lobotomy Labs: collect errors from logs, journal, plugins, config and doctor… | [v0.2.0](https://github.com/Lobotomy-Labs/errfix-rs/releases/latest) |
-| 2026-12-18 | [free-council-rs](https://github.com/Lobotomy-Labs/free-council-rs) | Rust CLI + token-gated phone page: track free LLM models, paste keys on your phone, run councils… | [v0.1.0](https://github.com/Lobotomy-Labs/free-council-rs/releases/latest) |
-| 2026-12-18 | [host-exec-rs](https://github.com/Lobotomy-Labs/host-exec-rs) | Token-gated loopback HTTP bridge and CLI for host-only commands: argv allowlist, path jail… | [v0.1.0](https://github.com/Lobotomy-Labs/host-exec-rs/releases/latest) |
-| 2026-12-18 | [imgrid-rs](https://github.com/Lobotomy-Labs/imgrid-rs) | Image-grid cut/pack, grid prompts and text-to-PNG token-savings toolkit: one Rust CLI, a skill and a… | [v0.1.0](https://github.com/Lobotomy-Labs/imgrid-rs/releases/latest) |
-| 2026-12-18 | [jarvis-vr-rs](https://github.com/Lobotomy-Labs/jarvis-vr-rs) | Clean-room Rust rebuild of Jarvis VR: voice assistant core (wake, intent, route, LLM bridge) and… | [v0.3.0](https://github.com/Lobotomy-Labs/jarvis-vr-rs/releases/latest) |
-| 2026-12-18 | [license-guard-rs](https://github.com/Lobotomy-Labs/license-guard-rs) | Licence policy CLI: classify dependency licences and enforce permissive-only for anything sold or… | [v0.1.0](https://github.com/Lobotomy-Labs/license-guard-rs/releases/latest) |
-| 2026-12-18 | [littlebit-rs](https://github.com/Lobotomy-Labs/littlebit-rs) | Local skill runtime and tiny-model toolkit: abstain-first packs built from your own skills… | [v0.1.0](https://github.com/Lobotomy-Labs/littlebit-rs/releases/latest) |
-| 2026-12-18 | [lobby-hub-rs](https://github.com/Lobotomy-Labs/lobby-hub-rs) | Mobile-first group chat hub + Lobotomy desktop/phone plugins for lobby group asks | [v0.1.0](https://github.com/Lobotomy-Labs/lobby-hub-rs/releases/latest) |
-| 2026-12-18 | [lobby-multiplayer-rs](https://github.com/Lobotomy-Labs/lobby-multiplayer-rs) | Rust multi-agent board + group router for Lobotomy profiles: claims, parallel workers, auto effort by… | [v0.1.0](https://github.com/Lobotomy-Labs/lobby-multiplayer-rs/releases/latest) |
-| 2026-12-18 | [lobotomy-stack](https://github.com/Lobotomy-Labs/lobotomy-stack) | One clone, every part — separate repos, visible folders | in progress |
-| 2026-12-18 | [oldpy-rs](https://github.com/Lobotomy-Labs/oldpy-rs) | Lobotomy Labs oldpy Rust parity | [v0.1.0](https://github.com/Lobotomy-Labs/oldpy-rs/releases/latest) |
-| 2026-12-18 | [platform-dev-rs](https://github.com/Lobotomy-Labs/platform-dev-rs) | Platform development tools for Lobotomy Labs across Android, Apple, Windows, Linux | [v0.4.1](https://github.com/Lobotomy-Labs/platform-dev-rs/releases/latest) |
-| 2026-12-18 | [port-rs](https://github.com/Lobotomy-Labs/port-rs) | - | [v0.2.0](https://github.com/Lobotomy-Labs/port-rs/releases/latest) |
 | 2026-12-18 | [powerkit-android](https://github.com/Lobotomy-Labs/powerkit-android) | Powerkit Android plugin for Lobotomy Labs | [v0.1.0](https://github.com/Lobotomy-Labs/powerkit-android/releases/latest) |
-| 2026-12-18 | [powerkit](https://github.com/Lobotomy-Labs/powerkit) | Rust toolkit for the Lobotomy stack — profiles, skills, local models, knowledge compression, token… | in progress |
-| 2026-12-18 | [researcher-loop-rs](https://github.com/Lobotomy-Labs/researcher-loop-rs) | Free research worker: nine keyless sources and open science APIs, free LLM planning, cited digests… | [v0.1.0](https://github.com/Lobotomy-Labs/researcher-loop-rs/releases/latest) |
-| 2026-12-18 | [secure-tree-rs](https://github.com/Lobotomy-Labs/secure-tree-rs) | Secure Tree backup and restore tool for Lobotomy Labs | [v0.1.0](https://github.com/Lobotomy-Labs/secure-tree-rs/releases/latest) |
-| 2026-12-18 | [token-spend-rs](https://github.com/Lobotomy-Labs/token-spend-rs) | Token cost and spending analysis for Lobotomy Labs: multi-source scan, in-depth report, savings, burn… | [v0.1.0](https://github.com/Lobotomy-Labs/token-spend-rs/releases/latest) |
-| 2026-12-18 | [triad-forge-rs](https://github.com/Lobotomy-Labs/triad-forge-rs) | Lobotomy Labs security testing CLI (triad-forge) | [v0.1.0](https://github.com/Lobotomy-Labs/triad-forge-rs/releases/latest) |
-| 2026-12-18 | [tui-rs](https://github.com/Lobotomy-Labs/tui-rs) | Ratatui terminal front-end for the Lobotomy Labs CLI: streaming chat, markdown, tool cards, @file… | [v0.1.0](https://github.com/Lobotomy-Labs/tui-rs/releases/latest) |
-| 2026-12-19 | [backup-rs](https://github.com/Lobotomy-Labs/backup-rs) | Back up, verify and restore Lobotomy profiles without copying secrets | [v0.1.0](https://github.com/Lobotomy-Labs/backup-rs/releases/latest) |
-| 2026-12-19 | [community-build-rs](https://github.com/Lobotomy-Labs/community-build-rs) | Community release loop for the Lobotomy stack | in progress |
-| 2026-12-19 | [context-meter-rs](https://github.com/Lobotomy-Labs/context-meter-rs) | Estimate Lobotomy chat context usage by kind and rank tool results to compact first | [v0.1.0](https://github.com/Lobotomy-Labs/context-meter-rs/releases/latest) |
-| 2026-12-19 | [dag-run-rs](https://github.com/Lobotomy-Labs/dag-run-rs) | DAG node runs for Lobotomy Labs Agent | in progress |
-| 2026-12-19 | [gateway-trust-rs](https://github.com/Lobotomy-Labs/gateway-trust-rs) | Trust-on-first-use TLS pinning for Lobotomy Labs gateways and credential hygiene audit | [v0.1.0](https://github.com/Lobotomy-Labs/gateway-trust-rs/releases/latest) |
-| 2026-12-19 | [lane-router-rs](https://github.com/Lobotomy-Labs/lane-router-rs) | - | in progress |
 | 2026-12-19 | [nedo-strix-rs](https://github.com/Lobotomy-Labs/nedo-strix-rs) | Lobotomy Labs stack part packaging NeDO GPU cloth solver (Apache-2.0) | in progress |
-| 2026-12-19 | [parity-rs](https://github.com/Lobotomy-Labs/parity-rs) | Standing parity agent group for every Lobotomy version: capability snapshot, parity matrix… | in progress |
-| 2026-12-19 | [skill-review-rs](https://github.com/Lobotomy-Labs/skill-review-rs) | Review, approve exact skill revisions, roll back and protect Lobotomy Labs skills | [v0.1.1](https://github.com/Lobotomy-Labs/skill-review-rs/releases/latest) |
-| 2026-12-19 | [skill-router-rs](https://github.com/Lobotomy-Labs/skill-router-rs) | Skill router for Lobotomy Labs: index the shared skill library and route tasks to expert skills | in progress |
-| 2026-12-19 | [verified-core-rs](https://github.com/Lobotomy-Labs/verified-core-rs) |  | in progress |
-| 2026-12-20 | [artcraft-stitch-rs](https://github.com/Lobotomy-Labs/artcraft-stitch-rs) | ArtCraft Stitch – Lobotomy Labs tool for stitching AI‑generated parts into videos | in progress |
-| 2026-12-20 | [limbs-rs](https://github.com/Lobotomy-Labs/limbs-rs) | Many-limb shape planner for Lobotomy Labs | in progress |
 | 2026-12-21 | [license-guard-rs-lobotomy](https://github.com/Lobotomy-Labs/license-guard-rs-lobotomy) | - | in progress |
 | 2026-12-21 | [lobotomy-license-guard-rs](https://github.com/Lobotomy-Labs/lobotomy-license-guard-rs) | - | in progress |
 | 2026-12-24 | [Lobotomy-Labs](https://github.com/Lobotomy-Labs/Lobotomy-Labs) | Lobotomy Labs — open-source agent stack | in progress |
